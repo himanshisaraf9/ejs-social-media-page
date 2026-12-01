@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quora | Post Details</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a href="/posts" class="brand">Quora</a>
+      <a href="/posts" class="back-btn">Back to Home</a>
+    </header>
+
+    <main class="container">
+      <div class="page-card">
+        <p class="post-id">Post ID: <%= post.id %></p>
+
+        <h2 class="user">@<%= post.username %></h2>
+
+        <p class="content"><%= post.content %></p>
+
+        <div class="post-actions">
+          <a href="/posts/<%= post.id %>/edit">Edit Post</a>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

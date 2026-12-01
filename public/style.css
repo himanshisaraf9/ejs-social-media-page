@@ -1,0 +1,271 @@
+/* =========================
+   1. General page styling
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f6f8;
+  color: #292929;
+  margin: 0;
+  padding: 35px 20px;
+  max-width: 950px;
+  margin-inline: auto;
+}
+
+h1 {
+  color: #b92b27;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+a {
+  color: #b92b27;
+  text-decoration: none;
+  font-weight: 600;
+  margin-right: 15px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  background-color: #b92b27;
+  color: white;
+  border: none;
+  padding: 9px 17px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+button:hover {
+  background-color: #921f1b;
+}
+
+/* =========================
+   2. Navigation bar
+========================= */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.brand {
+  font-size: 28px;
+  font-weight: bold;
+  color: #b92b27;
+  margin: 0;
+}
+
+.create-btn {
+  background-color: #b92b27;
+  color: white;
+  padding: 11px 18px;
+  border-radius: 7px;
+  margin: 0;
+}
+
+.create-btn:hover {
+  background-color: #921f1b;
+  text-decoration: none;
+}
+
+.back-btn {
+  color: #555;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* =========================
+   3. Homepage posts
+========================= */
+
+.subtitle {
+  color: #777;
+  margin-top: -20px;
+  margin-bottom: 30px;
+}
+
+.post {
+  background-color: white;
+  padding: 22px 25px;
+  margin-bottom: 20px;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.post:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.user {
+  color: #b92b27;
+  font-size: 17px;
+  margin-top: 0;
+}
+
+.content {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 22px;
+}
+
+.post-id {
+  color: #999;
+  font-size: 12px;
+  margin-top: 0;
+  margin-bottom: 25px;
+  overflow-wrap: anywhere;
+}
+
+/* =========================
+   4. Post action links/buttons
+========================= */
+
+.post-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.post-actions a {
+  margin: 0;
+}
+
+.post-actions form {
+  margin: 0;
+}
+
+.post-actions button {
+  margin: 0;
+}
+
+/* Delete button */
+
+form[action*="_method=DELETE"] button {
+  background-color: #f0eeee;
+  color: #b92b27;
+}
+
+form[action*="_method=DELETE"] button:hover {
+  background-color: #fce5e4;
+}
+
+/* =========================
+   5. Shared page card
+========================= */
+
+.page-card {
+  background-color: white;
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 35px;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.page-card h1 {
+  margin-bottom: 25px;
+}
+
+.page-card .subtitle {
+  margin-top: -15px;
+  margin-bottom: 30px;
+}
+
+/* =========================
+   6. Post forms
+========================= */
+
+.post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.post-form label {
+  font-weight: 600;
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+.post-form input,
+.post-form textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  outline: none;
+}
+
+.post-form input:focus,
+.post-form textarea:focus {
+  border-color: #b92b27;
+  box-shadow: 0 0 0 3px rgba(185, 43, 39, 0.1);
+}
+
+.post-form textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.post-form button {
+  margin-top: 15px;
+  padding: 13px;
+  font-size: 16px;
+}
+
+/* =========================
+   7. Validation messages
+========================= */
+
+.error-message {
+  background-color: #fce5e4;
+  color: #b92b27;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* =========================
+   8. Responsive layout
+========================= */
+
+@media (max-width: 600px) {
+  body {
+    padding: 20px 14px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  .post {
+    padding: 18px;
+  }
+
+  .page-card {
+    padding: 22px;
+    margin: 15px auto;
+  }
+}
